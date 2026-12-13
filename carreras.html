@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carreras técnicas | CECyTE 39 Agua Azul</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="pagina-carreras">
+
+    <!-- ENCABEZADO / NAVEGACIÓN -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="imagenes/logo.png" alt="Logo CECyTE 39 Agua Azul">
+                </a>
+            </div>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Mostrar u ocultar menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#plantel">Conoce el Plantel</a>
+                <a href="carreras.html" aria-current="page">Carreras</a>
+                <a href="index.html#galeria">Comunidad Agua Azul</a>
+                <a href="comercio_local.html">Comercio Local</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="carreras-hero carreras-portada">
+            <p class="carreras-plantel">CECyTE Plantel 39 · Agua Azul</p>
+            <h1>Carreras técnicas</h1>
+            <p>Conoce las opciones de formación técnica del plantel.</p>
+
+            <nav class="carreras-enlaces" aria-label="Explorar carreras">
+                <a href="informacion_programacion.html">Programación</a>
+                <a href="informacion_hoteleria.html">Hotelería</a>
+            </nav>
+        </section>
+
+        <div class="carreras-container">
+            <article class="carrera-card" id="programacion" aria-labelledby="titulo-programacion">
+                <header class="carrera-header">
+                    <h2 id="titulo-programacion">Técnico en Programación</h2>
+                </header>
+                <div class="carrera-body">
+                    <div class="carrera-seccion">
+                        <h3>¿De qué trata?</h3>
+                        <p>La programación consiste en diseñar y desarrollar soluciones con software, desde una página web hasta una aplicación que organiza información.</p>
+                    </div>
+                    <div class="carrera-seccion">
+                        <h3>Áreas de interés</h3>
+                        <ul>
+                            <li>Desarrollo de aplicaciones y sitios web</li>
+                            <li>Organización de datos</li>
+                            <li>Pruebas y resolución de problemas</li>
+                        </ul>
+                    </div>
+                    <a class="carrera-detalle" href="informacion_programacion.html">Ver información curricular de Programación</a>
+                </div>
+            </article>
+
+            <article class="carrera-card carrera-hoteleria" id="hoteleria" aria-labelledby="titulo-hoteleria">
+                <header class="carrera-header">
+                    <h2 id="titulo-hoteleria">Técnico en Hotelería</h2>
+                </header>
+                <div class="carrera-body">
+                    <div class="carrera-seccion">
+                        <h3>¿De qué trata?</h3>
+                        <p>La hotelería se centra en la atención a huéspedes y en la coordinación de los servicios que necesita un establecimiento de hospedaje.</p>
+                    </div>
+                    <div class="carrera-seccion">
+                        <h3>Áreas de interés</h3>
+                        <ul>
+                            <li>Recepción y atención a huéspedes</li>
+                            <li>Reservaciones y registro</li>
+                            <li>Coordinación de servicios de hospedaje</li>
+                        </ul>
+                    </div>
+                    <a class="carrera-detalle" href="informacion_hoteleria.html">Ver información curricular de Hotelería</a>
+                </div>
+            </article>
+        </div>
+
+        <div class="carreras-contacto">
+            <p>Si tienes dudas sobre las carreras, contacta al plantel.</p>
+            <a href="index.html#contacto">Contactar al plantel</a>
+        </div>
+    </main>
+
+</body>
+</html>

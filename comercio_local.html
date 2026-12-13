@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comercio local | CECyTE 39 Agua Azul</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="pagina-comercio">
+
+    <!-- ENCABEZADO / NAVEGACIÓN -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="imagenes/logo.png" alt="Logo CECyTE 39 Agua Azul">
+                </a>
+            </div>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Mostrar u ocultar menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#plantel">Conoce el Plantel</a>
+                <a href="carreras.html">Carreras</a>
+                <a href="index.html#galeria">Comunidad Agua Azul</a>
+                <a href="comercio_local.html" aria-current="page">Comercio Local</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <header class="comercio-portada">
+            <div class="comercio-ancho comercio-presentacion">
+                <div>
+                    <p class="comercio-lugar">Chiapas, México</p>
+                    <h1>Comercio Local de Agua Azul</h1>
+                    <p>Descubre los negocios de las familias de nuestros estudiantes y encuentra dónde comer, qué comprar y qué servicios hay durante tu visita.</p>
+                </div>
+                <img src="imagenes/cascadas.jpg" alt="Cascadas de Agua Azul, Chiapas">
+            </div>
+        </header>
+
+        <section class="comercio-ancho comercio-directorio" aria-labelledby="titulo-locales">
+            <h2 id="titulo-locales">Negocios de la comunidad</h2>
+            <div class="comercio-filtros" role="group" aria-label="Filtrar negocios por categoría" hidden>
+                <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+                <button type="button" data-filtro="comida" aria-pressed="false">Comida</button>
+                <button type="button" data-filtro="productos" aria-pressed="false">Productos</button>
+                <button type="button" data-filtro="servicios" aria-pressed="false">Servicios</button>
+            </div>
+            <p class="comercio-ejemplos">Explora los locales de Agua Azul y descubre dónde comer, qué productos comprar y qué servicios encontrar durante tu visita.</p>
+            <div class="comercio-lista">
+                <!-- Sustituye las fichas de ejemplo con los datos reales. Cambia el botón deshabilitado por un enlace con clase comercio-boton y la URL del mapa. Guarda las fotos y los menús en imagenes/comercio/. -->
+                <article class="comercio-local" data-categoria="comida">
+                    <img class="comercio-foto comercio-foto-pendiente" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="foto de comercio" title="foto de comercio">
+                    <div class="comercio-datos">
+                        <p class="comercio-categoria">Comida</p>
+                        <h3>Local de comida</h3>
+                        <dl>
+                            <dt><span aria-hidden="true">📍</span> Ubicación</dt>
+                            <dd>Por confirmar</dd>
+                            <dt><span aria-hidden="true">🕒</span> Horario</dt>
+                            <dd>Por confirmar</dd>
+                        </dl>
+                        <div class="comercio-acciones">
+                            <button class="comercio-boton" type="button" disabled>Cómo llegar</button>
+                            <details class="comercio-menu">
+                                <summary class="comercio-boton comercio-boton-principal">Ver menú</summary>
+                                <p>Menú próximamente.</p>
+                            </details>
+                        </div>
+                    </div>
+                </article>
+                <article class="comercio-local" data-categoria="productos">
+                    <img class="comercio-foto comercio-foto-pendiente" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="foto de comercio" title="foto de comercio">
+                    <div class="comercio-datos">
+                        <p class="comercio-categoria">Productos</p>
+                        <h3>Tienda local</h3>
+                        <dl>
+                            <dt><span aria-hidden="true">📍</span> Ubicación</dt>
+                            <dd>Por confirmar</dd>
+                            <dt><span aria-hidden="true">🕒</span> Horario</dt>
+                            <dd>Por confirmar</dd>
+                        </dl>
+                        <div class="comercio-acciones">
+                            <button class="comercio-boton" type="button" disabled>Cómo llegar</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="comercio-local" data-categoria="servicios">
+                    <img class="comercio-foto comercio-foto-pendiente" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="foto de comercio" title="foto de comercio">
+                    <div class="comercio-datos">
+                        <p class="comercio-categoria">Servicios</p>
+                        <h3>Negocio de servicios</h3>
+                        <dl>
+                            <dt><span aria-hidden="true">📍</span> Ubicación</dt>
+                            <dd>Por confirmar</dd>
+                            <dt><span aria-hidden="true">🕒</span> Horario</dt>
+                            <dd>Por confirmar</dd>
+                        </dl>
+                        <div class="comercio-acciones">
+                            <button class="comercio-boton" type="button" disabled>Cómo llegar</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <p id="comercio-sin-resultados" hidden>No hay negocios en esta categoría.</p>
+        </section>
+    </main>
+    <footer class="inicio-footer">
+        <p>CECyTE Plantel 39 · Agua Azul, Chiapas</p>
+    </footer>
+    <script>
+        const filtrosComercio = document.querySelector(".comercio-filtros");
+        const fichasComercio = document.querySelectorAll(".comercio-local");
+        const comercioSinResultados = document.getElementById("comercio-sin-resultados");
+
+        filtrosComercio.addEventListener("click", function (evento) {
+            const filtro = evento.target.closest("button[data-filtro]");
+            if (!filtro) return;
+
+            filtrosComercio.querySelectorAll("button").forEach(function (boton) {
+                boton.setAttribute("aria-pressed", String(boton === filtro));
+            });
+
+            let hayResultados = false;
+            fichasComercio.forEach(function (ficha) {
+                ficha.hidden = filtro.dataset.filtro !== "todos" && ficha.dataset.categoria !== filtro.dataset.filtro;
+                hayResultados = hayResultados || !ficha.hidden;
+            });
+            comercioSinResultados.hidden = hayResultados;
+        });
+        filtrosComercio.hidden = false;
+    </script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CECyTE 39 Agua Azul</title>
+
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="inicio-renovado">
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="nav-container">
+
+            <div class="logo">
+                <a href="index.html" aria-label="Ir al inicio">
+                    <img
+                        src="imagenes/logo.png"
+                        alt="Logo CECyTE 39 Agua Azul"
+                    >
+                </a>
+            </div>
+
+            <input
+                type="checkbox"
+                id="menu-toggle"
+                class="menu-toggle"
+            >
+
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+
+                <span class="inicio-texto-accesible">
+                    Mostrar u ocultar menú
+                </span>
+            </label>
+
+            <nav class="nav" aria-label="Navegación principal">
+                <a href="index.html" aria-current="page">Inicio</a>
+                <a href="#plantel">Conoce el Plantel</a>
+                <a href="carreras.html">Carreras</a>
+                <a href="#galeria">Comunidad Agua Azul</a>
+                <a href="comercio_local.html">Comercio Local</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="hero" aria-labelledby="titulo-inicio">
+            <div class="container">
+                <div class="hero-content">
+
+                    <h1 id="titulo-inicio">
+                        CECyTE Plantel 39
+                        <span>Agua Azul</span>
+                    </h1>
+
+                    <p>Educación, tecnología y comunidad</p>
+
+                    <div class="inicio-acento" aria-hidden="true"></div>
+
+                    <div class="hero-buttons">
+                        <a href="#plantel" class="btn btn-primary">
+                            Conoce el plantel
+                            <span aria-hidden="true">›</span>
+                        </a>
+
+                        <a href="carreras.html" class="btn btn-secondary">
+                            Ver carreras
+                            <span aria-hidden="true">›</span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONOCE EL PLANTEL -->
+        <section id="plantel" class="section bg-gris">
+            <div class="container">
+
+                <h2 class="section-title">Conoce nuestro plantel</h2>
+
+                <div class="grid-3">
+
+                    <article class="card">
+                        <svg
+                            class="inicio-icono"
+                            viewBox="0 0 64 64"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <circle cx="29" cy="35" r="23"></circle>
+                            <circle cx="29" cy="35" r="14"></circle>
+                            <circle cx="29" cy="35" r="5"></circle>
+                            <path d="M29 35 51 13M46 8v10h10M51 3v10h10"></path>
+                        </svg>
+
+                        <div class="inicio-card-texto">
+                            <h3>Nuestra misión</h3>
+                            <p>
+                                Brindar educación media superior de calidad
+                                tecnológica que impulse el desarrollo de
+                                nuestros estudiantes.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <svg
+                            class="inicio-icono"
+                            viewBox="0 0 64 64"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M5 58h54M9 58V27h15V17l8-6 8 6v10h15v31"></path>
+                            <path d="M32 11V3h12l-3 4 3 4H32M27 58V44h10v14"></path>
+                            <path d="M17 35h1m-1 9h1m28-9h1m-1 9h1M29 27h6m-6 8h6"></path>
+                        </svg>
+
+                        <div class="inicio-card-texto">
+                            <h3>Infraestructura</h3>
+                            <p>
+                                Contamos con aulas equipadas, laboratorios
+                                y áreas recreativas rodeadas de la naturaleza
+                                de Agua Azul.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <svg
+                            class="inicio-icono"
+                            viewBox="0 0 64 64"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <circle cx="32" cy="17" r="8"></circle>
+                            <circle cx="12" cy="25" r="6"></circle>
+                            <circle cx="52" cy="25" r="6"></circle>
+                            <path d="M17 55v-8a15 15 0 0 1 30 0v8"></path>
+                            <path d="M3 52v-5a10 10 0 0 1 12-10M61 52v-5a10 10 0 0 0-12-10"></path>
+                        </svg>
+
+                        <div class="inicio-card-texto">
+                            <h3>Vida estudiantil</h3>
+                            <p>
+                                Fomentamos el deporte, la cultura y actividades
+                                comunitarias para una formación integral.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- TRES TARJETAS GIRATORIAS -->
+        <section id="galeria" class="section">
+            <div class="container">
+
+                <h2 class="section-title">Comunidad Agua Azul</h2>
+
+                <div class="grid-galeria">
+
+                    <!-- TARJETA 1 -->
+                    <a
+                        href="aguaazul_fotos.html"
+                        class="inicio-enlace-foto"
+                        aria-label="Cascadas de Agua Azul: abrir galería"
+                    >
+                        <div class="inicio-giro">
+
+                            <div class="inicio-cara inicio-frente">
+                                <img
+                                    src="imagenes/cascadas.jpg"
+                                    alt="Cascadas de Agua Azul"
+                                >
+
+                                <h3>Cascadas de Agua Azul</h3>
+                            </div>
+
+                            <div
+                                class="inicio-cara inicio-reverso"
+                                aria-hidden="true">
+                                <img src="" alt="">
+                                <span>Comunidad Agua Azul</span>
+                            </div>
+
+                        </div>
+                    </a>
+
+                    <!-- TARJETA 2 -->
+                    <a
+                        href="plantel_fotos.html"
+                        class="inicio-enlace-foto"
+                        aria-label="Instalaciones del plantel: abrir galería"
+                    >
+                        <div class="inicio-giro">
+
+                            <div class="inicio-cara inicio-frente">
+                                <img
+                                    src="imagenes/plantel.jpg"
+                                    alt="Instalaciones del Plantel CECyTE 39"
+                                >
+
+                                <h3>Entorno del plantel</h3>
+                            </div>
+
+                            <div
+                                class="inicio-cara inicio-reverso"
+                                aria-hidden="true">
+                                <strong>Nuestro plantel</strong>
+                                <span>Conoce nuestros espacios</span>
+                            </div>
+
+                        </div>
+                    </a>
+
+                    <!-- TARJETA 3 -->
+                    <a
+                        href="nuestra_comunidad_fotos.html"
+                        class="inicio-enlace-foto"
+                        aria-label="Estudiantes del plantel: abrir galería"
+                    >
+                        <div class="inicio-giro">
+
+                            <div class="inicio-cara inicio-frente">
+                                <img
+                                    src="imagenes/descarga.jpg"
+                                    alt=""
+                                >
+
+                                <h3>Nuestra comunidad</h3>
+                            </div>
+
+                            <div
+                                class="inicio-cara inicio-reverso"
+                                aria-hidden="true"
+                            >
+                                <strong>Vida estudiantil</strong>
+                                <span>Somos Comunidad Agua Azul</span>
+                            </div>
+
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- COMERCIO LOCAL -->
+        <section id="comercio" class="inicio-info">
+            <div class="container">
+                <h2>Comercio local</h2>
+
+                <p>Conoce los negocios de las familias de nuestros estudiantes en Agua Azul.</p>
+                <p><a href="comercio_local.html">Ver directorio de negocios</a></p>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="inicio-info">
+            <div class="container">
+                <h2>Contacto</h2>
+
+                <p>
+                    ¿Tienes alguna duda o consulta?
+                    Visítanos en Agua Azul, Chiapas.
+                </p>
+                <div class="contacto-redes">
+                    <a class="contacto-facebook" href="https://www.facebook.com/share/18j3zWVwAq/">Facebook</a>
+                    <a class="contacto-instagram" href="https://www.instagram.com/cecyt_39aguaazul?utm_source=qr&amp;evlk=MXVxaWJjNHpscnpiNg==">Instagram</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="inicio-footer">
+        <p>CECyTE Plantel 39 · Agua Azul, Chiapas</p>
+    </footer>
+
+</body>
+</html>

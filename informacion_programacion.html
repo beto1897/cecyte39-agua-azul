@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Técnico en Programación</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="pagina-carreras">
+
+    <!-- ENCABEZADO / NAVEGACIÓN -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="imagenes/logo.png" alt="Logo CECyTE 39 Agua Azul">
+                </a>
+            </div>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Mostrar u ocultar menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#plantel">Conoce el Plantel</a>
+                <a href="carreras.html">Carreras</a>
+                <a href="index.html#galeria">Comunidad Agua Azul</a>
+                <a href="comercio_local.html">Comercio Local</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="curriculo curriculo-programacion">
+        <section class="carreras-hero">
+            <div class="curriculo-portada">
+                <p class="carreras-plantel">CECyTE Plantel 39 · Agua Azul</p>
+                <h1>Técnico en Programación</h1>
+                <p class="curriculo-intro">Conoce el plan de Programación, desde el diseño de software y las bases de datos hasta el desarrollo de aplicaciones web y móviles.</p>
+                <nav class="carreras-enlaces" aria-label="Navegación de carreras">
+                    <a href="#modulos">Módulos profesionales</a>
+                    <a href="#plan">Plan por semestre</a>
+                    <a class="curriculo-volver" href="carreras.html#programacion">Volver a Carreras</a>
+                </nav>
+            </div>
+        </section>
+
+        <section class="curriculo-seccion" id="modulos" aria-labelledby="titulo-modulos">
+            <h2 id="titulo-modulos">Módulos profesionales</h2>
+            <ol class="curriculo-modulos">
+                <li class="curriculo-modulo" id="modulo-1">
+                    <p class="curriculo-etiqueta">Módulo I · 2.º semestre</p>
+                    <h3>Desarrolla software de sistemas informáticos</h3>
+                    <ul>
+                        <li>Diseña software de sistemas informáticos</li>
+                        <li>Codifica software de sistemas informáticos</li>
+                        <li>Implementa software de sistemas informáticos</li>
+                    </ul>
+                </li>
+                <li class="curriculo-modulo" id="modulo-2">
+                    <p class="curriculo-etiqueta">Módulo II · 3.º semestre</p>
+                    <h3>Desarrolla software con herramientas orientadas a la productividad</h3>
+                    <ul>
+                        <li>Emplea frameworks para el desarrollo de software</li>
+                        <li>Aplica metodologías ágiles para el desarrollo de software</li>
+                    </ul>
+                </li>
+                <li class="curriculo-modulo" id="modulo-3">
+                    <p class="curriculo-etiqueta">Módulo III · 4.º semestre</p>
+                    <h3>Administra bases de datos en un sistema de información</h3>
+                    <ul>
+                        <li>Implementa bases de datos relacionales en un sistema de información</li>
+                        <li>Implementa bases de datos no relacionales en un sistema de información</li>
+                    </ul>
+                </li>
+                <li class="curriculo-modulo" id="modulo-4">
+                    <p class="curriculo-etiqueta">Módulo IV · 5.º semestre</p>
+                    <h3>Desarrolla aplicaciones web en un sistema de información</h3>
+                    <ul>
+                        <li>Construye aplicaciones web</li>
+                        <li>Implementa aplicaciones web</li>
+                    </ul>
+                </li>
+                <li class="curriculo-modulo" id="modulo-5">
+                    <p class="curriculo-etiqueta">Módulo V · 6.º semestre</p>
+                    <h3>Desarrolla aplicaciones móviles multiplataforma</h3>
+                    <ul>
+                        <li>Diseña aplicaciones móviles multiplataforma</li>
+                        <li>Implementa aplicaciones móviles multiplataforma</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+
+        <section class="curriculo-seccion" id="plan" aria-labelledby="titulo-plan">
+            <h2 id="titulo-plan">Plan por semestre</h2>
+            <p class="curriculo-nota">H/A indica las horas de mediación docente por semana y las horas totales del semestre, incluido el estudio independiente.</p>
+            <details class="curriculo-semestre">
+                <summary><strong>1.º semestre</strong><span>460 h · 46 créditos</span></summary>
+                <div class="curriculo-tabla">
+                    <table aria-label="Asignaturas del semestre 1">
+                        <thead>
+                            <tr><th scope="col">Asignatura o módulo</th><th scope="col">H/A</th><th scope="col">Créditos</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Lengua y Comunicación I<small>Leer y escribir para pensarnos juntos</small></th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Pensamiento Matemático I<small>Pensamiento aritmético</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Ciencias Naturales, Experimentales y Tecnología I<small>Invitación a la ciencia. Naturaleza de la materia</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Ciencias Sociales I<small>Estado, ciudadanía y relaciones de poder</small></th><td>2/40</td><td>4</td></tr>
+                            <tr><th scope="row">Pensamiento Filosófico y Humanidades I<small>El ejercicio de filosofar y la perspectiva humanista</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Cultura Digital I<small>Ciudadanía digital</small></th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Inglés I<small>To be, or not to be, that is the question</small></th><td>3/60</td><td>6</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+            <details class="curriculo-semestre">
+                <summary><strong>2.º semestre</strong><span>700 h · 70 créditos</span></summary>
+                <div class="curriculo-tabla">
+                    <table aria-label="Asignaturas del semestre 2">
+                        <thead>
+                            <tr><th scope="col">Asignatura o módulo</th><th scope="col">H/A</th><th scope="col">Créditos</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Lengua y Comunicación II<small>Libertad para imaginar, poder para comunicar</small></th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Pensamiento Matemático II<small>Introducción al álgebra</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Ciencias Naturales, Experimentales y Tecnología II<small>El poder de la energía</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Ciencias Sociales II<small>Organización, relaciones sociales y económicas</small></th><td>2/40</td><td>4</td></tr>
+                            <tr><th scope="row">Cultura Digital II<small>Aprendizaje individual y colaborativo</small></th><td>2/40</td><td>4</td></tr>
+                            <tr><th scope="row">Inglés II<small>These are a few of my favorite things</small></th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Módulo I<small>Desarrolla software de sistemas informáticos</small></th><td>17/340</td><td>34</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+            <details class="curriculo-semestre">
+                <summary><strong>3.º semestre</strong><span>700 h · 70 créditos</span></summary>
+                <div class="curriculo-tabla">
+                    <table aria-label="Asignaturas del semestre 3">
+                        <thead>
+                            <tr><th scope="col">Asignatura o módulo</th><th scope="col">H/A</th><th scope="col">Créditos</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Lengua y Comunicación III<small>Describir culturas, apropiarse de las palabras</small></th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Pensamiento Matemático III<small>Pensamiento algebraico e introducción a geometría plana</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Ciencias Naturales, Experimentales y Tecnología III<small>Nuestro hogar. El sistema terrestre</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Pensamiento Filosófico y Humanidades II<small>Las reflexiones filosóficas sobre el conocer</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Inglés III<small>What we were, we share</small></th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Módulo II<small>Desarrolla software con herramientas orientadas a la productividad</small></th><td>17/340</td><td>34</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+            <details class="curriculo-semestre">
+                <summary><strong>4.º semestre</strong><span>660 h · 66 créditos</span></summary>
+                <div class="curriculo-tabla">
+                    <table aria-label="Asignaturas del semestre 4">
+                        <thead>
+                            <tr><th scope="col">Asignatura o módulo</th><th scope="col">H/A</th><th scope="col">Créditos</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Pensamiento Matemático IV<small>Trigonometría y geometría analítica</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Ciencias Naturales, Experimentales y Tecnología IV<small>El poder de la química</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Ciencias Sociales III<small>Las dinámicas de la realidad actual: la condición estudiantil al centro</small></th><td>2/40</td><td>4</td></tr>
+                            <tr><th scope="row">Conciencia Histórica I<small>Coordenadas de la historia</small></th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Inglés IV<small>Should I stay or should I go?</small></th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Módulo III<small>Administra bases de datos en un sistema de información</small></th><td>17/340</td><td>34</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+            <details class="curriculo-semestre">
+                <summary><strong>5.º semestre</strong><span>640 h · 64 créditos</span></summary>
+                <div class="curriculo-tabla">
+                    <table aria-label="Asignaturas del semestre 5">
+                        <thead>
+                            <tr><th scope="col">Asignatura o módulo</th><th scope="col">H/A</th><th scope="col">Créditos</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Pensamiento Matemático V<small>Cálculo diferencial</small></th><td>5/100</td><td>10</td></tr>
+                            <tr><th scope="row">Ciencias Naturales, Experimentales y Tecnología V<small>Del átomo al universo. Fuerza y energía</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Conciencia Histórica II<small>La experiencia histórica</small></th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Inglés V<small>We are the champions</small></th><td>5/100</td><td>10</td></tr>
+                            <tr><th scope="row">Asignatura fundamental extendida a elegir</th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Módulo IV<small>Desarrolla aplicaciones web en un sistema de información</small></th><td>12/240</td><td>24</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+            <details class="curriculo-semestre">
+                <summary><strong>6.º semestre</strong><span>640 h · 64 créditos</span></summary>
+                <div class="curriculo-tabla">
+                    <table aria-label="Asignaturas del semestre 6">
+                        <thead>
+                            <tr><th scope="col">Asignatura o módulo</th><th scope="col">H/A</th><th scope="col">Créditos</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Pensamiento Matemático VI<small>Pensamiento estadístico y probabilístico</small></th><td>5/100</td><td>10</td></tr>
+                            <tr><th scope="row">Ciencias Naturales, Experimentales y Tecnología VI<small>¿Qué es la vida? Evolución y diversidad biológica</small></th><td>4/80</td><td>8</td></tr>
+                            <tr><th scope="row">Conciencia Histórica III<small>Navegar en el tiempo: investigaciones históricas</small></th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Pensamiento Filosófico y Humanidades III<small>Las reflexiones filosóficas sobre el hacer</small></th><td>5/100</td><td>10</td></tr>
+                            <tr><th scope="row">Asignatura fundamental extendida a elegir</th><td>3/60</td><td>6</td></tr>
+                            <tr><th scope="row">Módulo V<small>Desarrolla aplicaciones móviles multiplataforma</small></th><td>12/240</td><td>24</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+        </section>
+    </main>
+</body>
+</html>
